@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Open Fitness Framework – an open evidence layer for data fitness and interoperability</title>
+<meta name="description" content="OFF lets anyone sign evidence about a data asset, lets you decide whose evidence counts, and gives people and agents reproducible, explained decisions about fitness for a declared purpose.">
+<link rel="canonical" href="https://www.open-fitness-framework.org/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/schibsted-grotesk-400-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<meta name="theme-color" content="#f2f5f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1e26" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.open-fitness-framework.org/">
+<meta property="og:title" content="Open Fitness Framework">
+<meta property="og:description" content="An open evidence layer for data fitness and interoperability. Draft 0.3, open for review.">
+<meta property="og:image" content="https://www.open-fitness-framework.org/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Open Fitness Framework logo with the line: An open evidence layer for data fitness and interoperability">
+<meta name="twitter:card" content="summary_large_image">
+<script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="site-header__logo" href="/" aria-label="Open Fitness Framework, home">
+      <picture>
+        <source srcset="/assets/logo/off-lockup-reversed.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/logo/off-lockup.svg" alt="Open Fitness Framework" width="150" height="48">
+      </picture>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#use-cases">Use cases</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="https://github.com/open-fitness-framework/off-specification/blob/main/spec/0.3/open-fitness-framework-spec.md">Specification</a>
+      <a class="nav__optional" href="#try-it">Reference implementation</a>
+      <span class="chip chip--brand">Draft 0.3, open for review</span>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1 Hero -->
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <h1 class="hero__title">An open evidence layer for data fitness and interoperability</h1>
+        <p class="lead hero__lead">Is this data good enough for what you want to do with it? With OFF, anyone can assess data and sign what they found, and you decide whose evidence counts. People and agents get decisions for a declared purpose that are reproducible and explain themselves.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#use-cases">Walk through a use case</a>
+          <a class="btn btn--secondary" href="https://github.com/open-fitness-framework/off-specification/blob/main/spec/0.3/open-fitness-framework-spec.md">Read the specification</a>
+        </div>
+        <p class="hero__note">The reference implementation’s catalogue is coming soon. <a href="#try-it">What you can try today</a></p>
+      </div>
+
+      <figure class="net">
+        <svg viewBox="0 0 480 400" role="img" aria-labelledby="net-title net-desc">
+          <title id="net-title">Evidence from anyone, trust on your terms</title>
+          <desc id="net-desc">Signed reports from four trusted issuers, a state survey office, an independent lab, a validation service and a university QA bot, pass through your trust policy into an evaluator, which reaches the decision FIT for a tree-vitality model. A report from an unknown issuer is not accepted.</desc>
+          <ellipse class="net__contour" cx="342" cy="182" rx="132" ry="116"></ellipse>
+          <ellipse class="net__contour" cx="346" cy="180" rx="106" ry="96"></ellipse>
+          <path id="c1" class="net__line" d="M196 32 C 238 32, 240 148, 270 160"></path>
+          <path id="c2" class="net__line" d="M196 112 C 234 112, 240 168, 264 174"></path>
+          <path id="c3" class="net__line" d="M196 192 C 230 192, 240 186, 262 186"></path>
+          <path id="c4" class="net__line" d="M196 272 C 234 272, 240 208, 266 202"></path>
+          <path class="net__line" d="M342 262 L 342 318"></path>
+          <path class="net__line net__line--off" d="M196 352 C 222 352, 230 316, 244 292"></path>
+
+          <rect class="net__pill" x="1" y="10" width="195" height="44" rx="22"></rect>
+          <path class="net__signed" transform="translate(16 24.5)" d="M6 0L12 4.2V15H0V4.2Z"></path>
+          <text class="net__label" x="38" y="37">State survey office</text>
+          <rect class="net__pill" x="1" y="90" width="195" height="44" rx="22"></rect>
+          <path class="net__signed" transform="translate(16 104.5)" d="M6 0L12 4.2V15H0V4.2Z"></path>
+          <text class="net__label" x="38" y="117">Independent lab</text>
+          <rect class="net__pill" x="1" y="170" width="195" height="44" rx="22"></rect>
+          <path class="net__signed" transform="translate(16 184.5)" d="M6 0L12 4.2V15H0V4.2Z"></path>
+          <text class="net__label" x="38" y="197">Validation service</text>
+          <rect class="net__pill" x="1" y="250" width="195" height="44" rx="22"></rect>
+          <path class="net__signed" transform="translate(16 264.5)" d="M6 0L12 4.2V15H0V4.2Z"></path>
+          <text class="net__label" x="38" y="277">University QA bot</text>
+          <rect class="net__pill net__pill--off" x="1" y="330" width="195" height="44" rx="22"></rect>
+          <path class="net__signed net__signed--off" transform="translate(16 344.5)" d="M6 0L12 4.2V15H0V4.2Z"></path>
+          <text class="net__label net__label--off" x="38" y="357">Unknown issuer</text>
+
+          <circle class="net__ring" cx="342" cy="182" r="79"></circle>
+          <text class="net__ring-title" x="342" y="180" text-anchor="middle">Evaluator</text>
+          <text class="net__ring-note" x="342" y="201" text-anchor="middle">under your</text>
+          <text class="net__ring-note" x="342" y="217" text-anchor="middle">trust policy</text>
+
+          <g transform="translate(272 320) rotate(6 70 28)">
+            <rect class="net__stamp" x="0" y="0" width="140" height="56" rx="4"></rect>
+            <text class="net__stamp-label" x="14" y="32">FIT</text>
+            <text class="net__stamp-purpose" x="14" y="47">Tree-vitality model</text>
+          </g>
+
+          <g class="net__travellers" aria-hidden="true">
+            <path class="net__traveller" d="M-6 -7.5L0 -11.7L6 -7.5V3.3H-6Z" opacity="0"><animateMotion dur="1.1s" begin="indefinite" fill="remove"><mpath href="#c1"></mpath></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.1s" begin="indefinite" fill="remove"></animate></path>
+            <path class="net__traveller" d="M-6 -7.5L0 -11.7L6 -7.5V3.3H-6Z" opacity="0"><animateMotion dur="1.1s" begin="indefinite" fill="remove"><mpath href="#c2"></mpath></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.1s" begin="indefinite" fill="remove"></animate></path>
+            <path class="net__traveller" d="M-6 -7.5L0 -11.7L6 -7.5V3.3H-6Z" opacity="0"><animateMotion dur="1.1s" begin="indefinite" fill="remove"><mpath href="#c3"></mpath></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.1s" begin="indefinite" fill="remove"></animate></path>
+            <path class="net__traveller" d="M-6 -7.5L0 -11.7L6 -7.5V3.3H-6Z" opacity="0"><animateMotion dur="1.1s" begin="indefinite" fill="remove"><mpath href="#c4"></mpath></animateMotion><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.15;0.8;1" dur="1.1s" begin="indefinite" fill="remove"></animate></path>
+          </g>
+        </svg>
+        <figcaption>Signed reports can come from anyone. Your trust policy decides which issuers count, and for which claims.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2 Use cases -->
+  <section class="section" id="use-cases" aria-labelledby="use-cases-title">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title" id="use-cases-title">See it work</h2>
+        <p class="lead">Three end-to-end walkthroughs, each from published requirements to a decision you can trace. Raster, vector and structured data, one model. Pick the one closest to your data.</p>
+      </div>
+
+      <div class="cases">
+        <article class="case">
+          <div class="case__figure"><img src="/assets/figures/aoi-campaign-coverage.svg" alt="Chart: valid leaf-on coverage of the area of interest per campaign in asset A" width="820" height="300" loading="lazy"></div>
+          <div class="case__body">
+            <span class="chip">Raster, ML training data</span>
+            <h3 class="case__title">Tree vitality from aerial imagery</h3>
+            <p class="case__text">A research group’s agent needs imagery to train a tree-vitality model. A commercial satellite mosaic fails on its own vendor’s report: the pixels are too coarse and the near-infrared band is missing. The state survey’s orthophotos can’t be judged until someone assesses the area of interest, so the agent asks an independent lab for exactly that evidence.</p>
+            <div class="trajectory" aria-label="Decision for the orthophotos: not assessable, then a lab report is added, then fit">
+              <span class="decision decision--not-assessable">NOT_ASSESSABLE</span>
+              <span class="trajectory__link"></span>
+              <span class="trajectory__event"><span class="signed"></span>Lab report added</span>
+              <span class="trajectory__link"></span>
+              <span class="decision decision--fit">FIT</span>
+            </div>
+          </div>
+          <div class="case__stub">
+            <span class="case__for">For ML teams and imagery providers</span>
+            <a class="case__link" href="https://github.com/open-fitness-framework/off-specification/blob/main/spec/0.3/guide/tree-vitality-orthoimagery.md">Follow the agent</a>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case__figure"><img src="/assets/figures/road-network-topology-errors.svg" alt="Chart: topology errors counted by the link–node and link-sequence definitions" width="840" height="330" loading="lazy"></div>
+          <div class="case__body">
+            <span class="chip">Vector, spatial data infrastructure</span>
+            <h3 class="case__title">A road network for a national geoportal</h3>
+            <p class="case__text">Before a national coordination office lists a road network, its agent checks it against a community profile. Validators find broken link sequences and road-class codes outside the INSPIRE codelist, and the decision comes with a traceable to-do list. The mapping agency fixes its transformation and publishes a new snapshot.</p>
+            <div class="trajectory" aria-label="Snapshot 1 not fit, then a new snapshot is published, snapshot 2 fit">
+              <span class="decision decision--not-fit">NOT_FIT</span>
+              <span class="trajectory__link"></span>
+              <span class="trajectory__event">New snapshot</span>
+              <span class="trajectory__link"></span>
+              <span class="decision decision--fit">FIT</span>
+            </div>
+          </div>
+          <div class="case__stub">
+            <span class="case__for">For SDI coordinators, mapping agencies and validator operators</span>
+            <a class="case__link" href="https://github.com/open-fitness-framework/off-specification/blob/main/spec/0.3/guide/inspire-road-network.md">Watch the check</a>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case__figure"><img src="/assets/figures/clinical-trial-sampled-audit.svg" alt="Chart: sampled source-data audit, selected sites and the error-rate bound" width="840" height="330" loading="lazy"></div>
+          <div class="case__body">
+            <span class="chip">Structured, regulated data</span>
+            <h3 class="case__title">Clinical trial data before submission</h3>
+            <p class="case__text">A sponsor’s agent checks Phase 3 study data before an FDA submission. Two trusted validators disagree: one reports 27 errors, the other none. OFF doesn’t pick a winner. The cause is a validator bug; its vendor revokes the report and issues a corrected one. The data never changes.</p>
+            <div class="trajectory" aria-label="Conflict, not assessable, then the faulty report is revoked, then fit">
+              <span class="outcome outcome--conflict"><span class="outcome__mark"></span>CONFLICT</span>
+              <span class="trajectory__link"></span>
+              <span class="trajectory__event">Report revoked</span>
+              <span class="trajectory__link"></span>
+              <span class="decision decision--fit">FIT</span>
+            </div>
+          </div>
+          <div class="case__stub">
+            <span class="case__for">For sponsors, CROs and validator vendors</span>
+            <a class="case__link" href="https://github.com/open-fitness-framework/off-specification/blob/main/spec/0.3/guide/clinical-trial-submission.md">See the conflict resolved</a>
+          </div>
+        </article>
+      </div>
+      <p class="small cases__note">Scenarios are inspired by real practice. All organisations, identifiers and figures are invented. An OFF decision is not a statement of legal or regulatory compliance.</p>
+
+      <div class="band">
+        <svg class="band__contours" viewBox="0 0 520 320" aria-hidden="true">
+          <ellipse cx="300" cy="160" rx="240" ry="150"></ellipse>
+          <ellipse cx="310" cy="156" rx="190" ry="118"></ellipse>
+          <ellipse cx="320" cy="152" rx="140" ry="86"></ellipse>
+          <ellipse cx="328" cy="150" rx="90" ry="54"></ellipse>
+        </svg>
+        <div class="band__inner">
+          <div>
+            <h3 class="band__title">Interoperability, one snapshot at a time</h3>
+            <p class="band__text">All three stories are loops, not certification events. Every round leaves signed evidence behind, and earlier decisions stay exactly as they were recorded.</p>
+          </div>
+          <ol class="loop">
+            <li>Evaluate against a declared purpose</li>
+            <li>See what is missing, failing or in conflict</li>
+            <li>Fix the data or gather the evidence</li>
+            <li>Publish a new snapshot or report</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 What you get -->
+  <section class="section" id="benefits" aria-labelledby="benefits-title">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title" id="benefits-title">Built for both sides of the data</h2>
+      </div>
+      <div class="roles">
+        <div class="role">
+          <h3 class="role__title">If you publish or own data</h3>
+          <ul class="benefits">
+            <li><strong>Measure once, serve many purposes.</strong> Your reports record what was observed. Thresholds live in each user’s profile, so one assessment can support many uses without being redone.</li>
+            <li><strong>Show that your data works, not only that it conforms.</strong> Formal conformance is one kind of evidence. A successful run in a real workflow, or an expert’s attestation, is another. A profile states which kinds it needs.</li>
+            <li><strong>Your fixes count.</strong> Evidence is bound to an exact snapshot by cryptographic digest. A corrected version is judged on its own evidence, and findings about an old version don’t follow it.</li>
+            <li><strong>Rejections you can act on.</strong> A NOT_FIT decision names the requirement that failed and the evidence behind it.</li>
+            <li><strong>No gatekeeper.</strong> Publish reports beside your data, in a catalogue or through an API. No central registry or platform is required.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <h3 class="role__title">If you select data, or build agents that do</h3>
+          <ul class="benefits">
+            <li><strong>Say what your purpose needs, once.</strong> A fitness profile states your requirements in a machine-readable form that people and agents can both apply.</li>
+            <li><strong>Answers that never guess.</strong> Missing evidence is never a pass, a crashed validator is never a failure, and contradictions are shown, not hidden.</li>
+            <li><strong>Trust on your terms.</strong> Your trust policy decides which issuers and keys to accept, and for which kinds of claims.</li>
+            <li><strong>Let agents choose data, and show their work.</strong> Evaluation is deterministic, and every decision records which evidence was accepted, which was excluded, and why. The people who stand behind an agent’s choice can check it.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="strip">
+        <h3 class="strip__title">If you assess data</h3>
+        <p>Your validator runs, measurements, audits and expert reviews become signed reports that any OFF evaluator can verify and reuse, for purposes you didn’t have to anticipate.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 How it works -->
+  <section class="section" id="how-it-works" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title" id="how-title">Fitness is earned, not declared</h2>
+        <p class="lead">OFF doesn’t ask whether data is good. It asks whether the available, trusted evidence shows that one exact version of the data meets the requirements of one declared purpose.</p>
+      </div>
+
+      <div class="how">
+        <dl class="objects">
+          <div>
+            <dt>Fitness profile</dt>
+            <dd>What a purpose requires. For example: height values at least 98&nbsp;% complete, and conformant with schema X.</dd>
+          </div>
+          <div>
+            <dt>Fitness report</dt>
+            <dd>A signed credential with test results or quality measurements about one exact snapshot of a data asset.</dd>
+          </div>
+          <div>
+            <dt>Fitness decision</dt>
+            <dd>The result of applying a profile to the reports under a local trust policy, with the reasons behind it.</dd>
+          </div>
+        </dl>
+
+        <div class="example">
+          <h3 class="example__title">One measurement, two purposes</h3>
+          <div class="example__stage" role="img" aria-label="One signed report measures height completeness of a buildings snapshot at 0.987. A city overview map needs at least 0.98 and is FIT. A flood-risk model needs at least 0.995 and is NOT_FIT.">
+            <div class="tag" aria-hidden="true">
+              <span class="tag__hole"></span>
+              <span class="tag__title">Fitness report</span>
+              <span class="tag__row"><span>Snapshot</span><span class="tag__value">buildings, 2026-11-01</span></span>
+              <span class="tag__row"><span>Measured</span><span class="tag__value">height completeness</span></span>
+              <span class="tag__row"><span>Value</span><span class="tag__figure">0.987</span></span>
+              <span class="tag__row"><span>Signed by</span><span class="tag__id">validator.example</span></span>
+            </div>
+            <span class="stamp stamp--fit" aria-hidden="true"><span class="stamp__label">FIT</span><span class="stamp__purpose">City overview map, needs ≥ 0.98</span></span>
+            <span class="stamp stamp--not-fit" aria-hidden="true"><span class="stamp__label">NOT_FIT</span><span class="stamp__purpose">Flood-risk model, needs ≥ 0.995</span></span>
+          </div>
+          <p class="small">The requirements belong to the purpose, not to the data. Example from section 15.2 of the specification.</p>
+        </div>
+      </div>
+
+      <div class="flow" aria-label="How a decision is made">
+        <div class="flow__inputs">
+          <div class="flow__box"><strong>Fitness profile</strong><span>Requirements for a purpose</span></div>
+          <div class="flow__box"><strong>Signed fitness reports</strong><span>Tests and measurements about one snapshot</span></div>
+          <div class="flow__box"><strong>Local trust policy</strong><span>Which issuers and keys to accept</span></div>
+        </div>
+        <div class="flow__arrow" aria-hidden="true"></div>
+        <div class="flow__evaluator"><strong>Evaluator</strong><span>deterministic, explains itself</span></div>
+        <div class="flow__arrow" aria-hidden="true"></div>
+        <div class="flow__decision">
+          <div class="flow__box"><strong>Fitness decision</strong><span>With accepted and excluded evidence, and why</span></div>
+        </div>
+      </div>
+
+      <div class="outcomes">
+        <div class="outcomes__group">
+          <h3 class="outcomes__title">Per requirement</h3>
+          <div class="outcomes__row">
+            <span class="outcome outcome--pass"><span class="outcome__mark"></span>PASS</span>
+            <span class="outcome outcome--fail"><span class="outcome__mark"></span>FAIL</span>
+            <span class="outcome outcome--unknown"><span class="outcome__mark"></span>UNKNOWN</span>
+            <span class="outcome outcome--conflict"><span class="outcome__mark"></span>CONFLICT</span>
+          </div>
+          <p class="small">UNKNOWN means the evidence is missing or inconclusive. CONFLICT means two trusted sources disagree.</p>
+        </div>
+        <div class="outcomes__group">
+          <h3 class="outcomes__title">Per decision</h3>
+          <div class="outcomes__row">
+            <span class="decision decision--fit">FIT</span>
+            <span class="decision decision--not-fit">NOT_FIT</span>
+            <span class="decision decision--not-assessable">NOT_ASSESSABLE</span>
+          </div>
+          <p class="small">NOT_ASSESSABLE is an honest answer: it says what evidence would be needed, instead of guessing.</p>
+        </div>
+      </div>
+
+      <div class="evidence">
+        <div>
+          <h3 class="evidence__title">Evidence from anyone, trust on your terms</h3>
+          <p class="evidence__text">Evidence about data already exists, scattered across validators, audits and the experience of the people who use it. OFF gives it one shape. A valid signature shows who made a claim and that it hasn’t been altered. It doesn’t show that the claim is true; that judgement stays with each evaluator’s trust policy.</p>
+        </div>
+        <div>
+          <p class="small">In the three guides alone, reports come from:</p>
+          <ul class="issuers">
+            <li class="issuer"><span class="signed"></span>A publisher assessing its own product</li>
+            <li class="issuer"><span class="signed"></span>A vendor assessing its own mosaic</li>
+            <li class="issuer"><span class="signed"></span>An independent lab, asked by an agent</li>
+            <li class="issuer"><span class="signed"></span>An accredited validation service</li>
+            <li class="issuer"><span class="signed"></span>A university QA bot</li>
+            <li class="issuer"><span class="signed"></span>Two competing validator vendors</li>
+            <li class="issuer"><span class="signed"></span>A sampled source-data audit</li>
+            <li class="issuer"><span class="signed"></span>A data manager’s attestation</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="standards">
+        <h3 class="standards__title">Built on standards you already use</h3>
+        <ul class="standards__list">
+          <li><a href="https://www.w3.org/TR/EARL10-Schema/">W3C EARL</a></li>
+          <li><a href="https://www.w3.org/TR/vocab-dqv/">W3C DQV</a></li>
+          <li><a href="https://www.w3.org/TR/vc-data-model-2.0/">W3C Verifiable Credentials 2.0</a></li>
+          <li><a href="https://www.w3.org/TR/vc-bitstring-status-list/">W3C Bitstring Status List</a></li>
+          <li><a href="https://www.w3.org/TR/shacl/">SHACL</a></li>
+          <li><a href="https://json-schema.org/">JSON Schema</a></li>
+          <li><a href="https://www.w3.org/TR/prov-o/">PROV-O</a></li>
+          <li><a href="https://www.w3.org/TR/vocab-dcat-3/">DCAT 3</a></li>
+          <li><a href="https://www.iso.org/standard/78900.html">ISO 19157-1</a></li>
+        </ul>
+        <p class="standards__text">OFF adopts and connects established specifications, and adds the missing piece: rules for when evidence is acceptable, and how it leads to a decision for a given purpose.</p>
+        <p class="core">A core evaluator works offline with locally supplied files. No RDF store, central registry or network service is needed. Optional extensions add sampled coverage (E1), retrievable evidence (E2), alternative and advisory requirements (E3), revocation (E4) and portable replay (E5).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 Try it -->
+  <section class="section" id="try-it" aria-labelledby="try-title">
+    <div class="wrap">
+      <div class="try">
+        <div class="try__text">
+          <h2 class="section__title" id="try-title">Try it</h2>
+          <p class="lead">The reference implementation comes with a catalogue interface, which will be published soon. Until then, the worked example in the specification walks through a complete profile, report, trust policy, evaluation request and decision.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="https://github.com/open-fitness-framework/off-specification/blob/main/spec/0.3/open-fitness-framework-spec.md#appendix-a-worked-example-informative">See the worked example</a>
+            <a class="btn btn--secondary" href="https://github.com/open-fitness-framework/off-specification/blob/main/spec/0.3/open-fitness-framework-spec.md#2-conformance-and-terminology">Start with the core path</a>
+          </div>
+        </div>
+        <div class="try__soon">
+          <span class="chip chip--brand">Coming soon</span>
+          <strong>Reference implementation catalogue</strong>
+          <span class="try__host">catalogue.open-fitness-framework.org</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div>
+        <h2 class="footer__title">Status</h2>
+        <p>OFF 0.3 is a working draft, published for review. Before 1.0, the community still needs to agree on governance and a change process, publish the first domain definitions, and build a conformance test suite validated by two independent implementations.</p>
+      </div>
+      <div>
+        <h2 class="footer__title">What OFF is not</h2>
+        <p>OFF doesn’t grant access to data, establish legal or regulatory compliance, or decide on your behalf whom to trust. It isn’t a catalogue of quality metrics, and it doesn’t require a central registry or platform.</p>
+      </div>
+      <div>
+        <h2 class="footer__title">Free to implement</h2>
+        <p>Anyone may implement OFF, free of charge, for any purpose. Examples, schemas, contexts and tests are licensed under Apache 2.0; the specification text under an adapted W3C Document License. <a href="https://github.com/open-fitness-framework/off-specification#license">Licence details</a></p>
+      </div>
+      <div>
+        <h2 class="footer__title">Get involved</h2>
+        <p>Questions, gaps and proposals are welcome. <a href="https://github.com/open-fitness-framework/off-specification/issues">Open an issue</a></p>
+        <p>Editor: Thorsten Reitz (<a href="https://wetransform.to/">wetransform</a>)</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <picture>
+        <source srcset="/assets/logo/off-lockup-reversed.svg" media="(prefers-color-scheme: dark)">
+        <img src="/assets/logo/off-lockup.svg" alt="Open Fitness Framework" width="120" height="39" loading="lazy">
+      </picture>
+      <nav class="footer__links" aria-label="Legal">
+        <a href="https://wetransform.to/imprint/">Imprint</a>
+        <a href="/privacy/">Privacy policy</a>
+        <a href="https://github.com/open-fitness-framework/off-specification">GitHub</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
