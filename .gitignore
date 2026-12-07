@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Source fonts and intermediate files downloaded by tools/build_assets.py
+tools/.cache/
+
+# Cloudflare and Node tooling, if used locally
+.wrangler/
+node_modules/
+
+# Operating systems and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
